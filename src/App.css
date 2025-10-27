@@ -1,0 +1,40 @@
+body{
+margin: 0;
+background-color: rgb(248, 135, 135);
+color: rgb(253, 0, 55);
+padding: 50px;
+}
+
+.card{
+display: flex;
+align-items: center;
+border: 1px solid black;
+box-shadow: 0px 0px 10px rgb(255, 0, 0);
+margin-top: 30px;
+padding: 5px 40px;
+border-color: crimson;
+border-radius: 40px;
+justify-content: space-between;
+
+}
+
+.ddd{
+
+
+
+   display: flex;
+   justify-content: center;
+align-items: center;
+gap: 8px;
+margin-top: 40px;
+}
+
+button{
+padding: 5px;
+background-color: rgb(252, 72, 72);
+border-radius: 15px;
+color: rgb(255, 0, 21);
+border-color: crimson;
+}
+
+
